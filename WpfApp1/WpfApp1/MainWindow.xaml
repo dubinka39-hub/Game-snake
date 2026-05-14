@@ -1,0 +1,54 @@
+﻿<Window x:Class="SnakeWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+
+        Title="Snake Game"
+
+        WindowState="Maximized"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+
+        Background="#111">
+
+    <Grid>
+
+        <Canvas Name="GameCanvas"
+                Width="800"
+                Height="600"
+                Background="#1E1E1E"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"/>
+
+        <StackPanel HorizontalAlignment="Left"
+                    VerticalAlignment="Top"
+                    Margin="20">
+
+            <TextBlock Name="ScoreText"
+                       Text="Score: 0"
+                       Foreground="White"
+                       FontSize="24"
+                       Margin="0 0 0 10"/>
+
+            <Button Name="StartButton"
+                    Content="Start"
+                    Width="120"
+                    Height="40"
+                    Margin="0 0 0 10"
+                    Click="StartButton_Click"/>
+
+            <Button Name="PauseButton"
+                    Content="Pause"
+                    Width="120"
+                    Height="40"
+                    Margin="0 0 0 10"
+                    Click="PauseButton_Click"/>
+
+            <Button Name="RestartButton"
+                    Content="Restart"
+                    Width="120"
+                    Height="40"
+                    Click="RestartButton_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Window>
